@@ -10,3 +10,16 @@ $ tar xvf arduino-1.6.12-linux64.tar.xz
 $ cd arduino-1.6.12
 $ ./install.sh
 ```
+
+## 2. Install `razor_imu_9dof`
+Install by apt
+```bash
+$ sudo apt install ros-kinetic-razor-imu-9dof
+````
+Install by source
+```bash
+$ cd <catkin_ws>/src
+$ git clone -b kinetic-devel https://github.com/RyodoTanaka/razor_imu_9dof.git
+$ cd <catkin_ws>
+$ catkin build
+```
