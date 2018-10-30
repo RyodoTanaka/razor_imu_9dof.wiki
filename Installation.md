@@ -21,3 +21,9 @@ $ git clone -b kinetic-devel https://github.com/RyodoTanaka/razor_imu_9dof.git
 $ cd <catkin_ws>
 $ catkin build
 ```
+
+## 3. Install Arduino Library for razor_imu_9ddof
+#### 3-1 clone the Arduino IDE Library
+```bash
+$ git clone https://github.com/sparkfun/9DOF_Razor_IMU.git
+```
